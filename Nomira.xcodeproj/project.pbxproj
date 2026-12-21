@@ -1,0 +1,553 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 110;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		51F2617B30D8CD27006A3CFB /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = 51F2617A30D8CD1E006A3CFB /* .gitignore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		51F2616030D8CB3C006A3CFB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 51F2614A30D8CB3A006A3CFB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 51F2615130D8CB3A006A3CFB;
+			remoteInfo = Nomira;
+		};
+		51F2616A30D8CB3C006A3CFB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 51F2614A30D8CB3A006A3CFB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 51F2615130D8CB3A006A3CFB;
+			remoteInfo = Nomira;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		51F2615230D8CB3A006A3CFB /* Nomira.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Nomira.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		51F2615F30D8CB3C006A3CFB /* NomiraTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NomiraTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		51F2616930D8CB3C006A3CFB /* NomiraUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NomiraUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		51F2617A30D8CD1E006A3CFB /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		51F2615430D8CB3A006A3CFB /* Nomira */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Nomira;
+			sourceTree = "<group>";
+		};
+		51F2616230D8CB3C006A3CFB /* NomiraTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = NomiraTests;
+			sourceTree = "<group>";
+		};
+		51F2616C30D8CB3C006A3CFB /* NomiraUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = NomiraUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		51F2614F30D8CB3A006A3CFB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		51F2615C30D8CB3C006A3CFB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		51F2616630D8CB3C006A3CFB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		51F2614930D8CB3A006A3CFB = {
+			isa = PBXGroup;
+			children = (
+				51F2615430D8CB3A006A3CFB /* Nomira */,
+				51F2616230D8CB3C006A3CFB /* NomiraTests */,
+				51F2616C30D8CB3C006A3CFB /* NomiraUITests */,
+				51F2617A30D8CD1E006A3CFB /* .gitignore */,
+				51F2615330D8CB3A006A3CFB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		51F2615330D8CB3A006A3CFB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				51F2615230D8CB3A006A3CFB /* Nomira.app */,
+				51F2615F30D8CB3C006A3CFB /* NomiraTests.xctest */,
+				51F2616930D8CB3C006A3CFB /* NomiraUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		51F2615130D8CB3A006A3CFB /* Nomira */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 51F2617130D8CB3C006A3CFB /* Build configuration list for PBXNativeTarget "Nomira" */;
+			buildPhases = (
+				51F2614E30D8CB3A006A3CFB /* Sources */,
+				51F2614F30D8CB3A006A3CFB /* Frameworks */,
+				51F2615030D8CB3A006A3CFB /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				51F2615430D8CB3A006A3CFB /* Nomira */,
+			);
+			name = Nomira;
+			productName = Nomira;
+			productReference = 51F2615230D8CB3A006A3CFB /* Nomira.app */;
+			productType = "com.apple.product-type.application";
+		};
+		51F2615E30D8CB3C006A3CFB /* NomiraTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 51F2617430D8CB3C006A3CFB /* Build configuration list for PBXNativeTarget "NomiraTests" */;
+			buildPhases = (
+				51F2615B30D8CB3C006A3CFB /* Sources */,
+				51F2615C30D8CB3C006A3CFB /* Frameworks */,
+				51F2615D30D8CB3C006A3CFB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				51F2616130D8CB3C006A3CFB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				51F2616230D8CB3C006A3CFB /* NomiraTests */,
+			);
+			name = NomiraTests;
+			productName = NomiraTests;
+			productReference = 51F2615F30D8CB3C006A3CFB /* NomiraTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		51F2616830D8CB3C006A3CFB /* NomiraUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 51F2617730D8CB3C006A3CFB /* Build configuration list for PBXNativeTarget "NomiraUITests" */;
+			buildPhases = (
+				51F2616530D8CB3C006A3CFB /* Sources */,
+				51F2616630D8CB3C006A3CFB /* Frameworks */,
+				51F2616730D8CB3C006A3CFB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				51F2616B30D8CB3C006A3CFB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				51F2616C30D8CB3C006A3CFB /* NomiraUITests */,
+			);
+			name = NomiraUITests;
+			productName = NomiraUITests;
+			productReference = 51F2616930D8CB3C006A3CFB /* NomiraUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		51F2614A30D8CB3A006A3CFB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					51F2615130D8CB3A006A3CFB = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					51F2615E30D8CB3C006A3CFB = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = 51F2615130D8CB3A006A3CFB;
+					};
+					51F2616830D8CB3C006A3CFB = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = 51F2615130D8CB3A006A3CFB;
+					};
+				};
+			};
+			buildConfigurationList = 51F2614D30D8CB3A006A3CFB /* Build configuration list for PBXProject "Nomira" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 51F2614930D8CB3A006A3CFB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 51F2615330D8CB3A006A3CFB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				51F2615130D8CB3A006A3CFB /* Nomira */,
+				51F2615E30D8CB3C006A3CFB /* NomiraTests */,
+				51F2616830D8CB3C006A3CFB /* NomiraUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		51F2615030D8CB3A006A3CFB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+				51F2617B30D8CD27006A3CFB /* .gitignore in Resources */,
+			);
+		};
+		51F2615D30D8CB3C006A3CFB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		51F2616730D8CB3C006A3CFB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		51F2614E30D8CB3A006A3CFB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		51F2615B30D8CB3C006A3CFB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		51F2616530D8CB3C006A3CFB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		51F2616130D8CB3C006A3CFB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 51F2615130D8CB3A006A3CFB /* Nomira */;
+			targetProxy = 51F2616030D8CB3C006A3CFB /* PBXContainerItemProxy */;
+		};
+		51F2616B30D8CB3C006A3CFB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 51F2615130D8CB3A006A3CFB /* Nomira */;
+			targetProxy = 51F2616A30D8CB3C006A3CFB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		51F2616F30D8CB3C006A3CFB /* Debug configuration for PBXProject "Nomira" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		51F2617030D8CB3C006A3CFB /* Release configuration for PBXProject "Nomira" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		51F2617230D8CB3C006A3CFB /* Debug configuration for PBXNativeTarget "Nomira" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nomira.ssollnncce.com.Nomira;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		51F2617330D8CB3C006A3CFB /* Release configuration for PBXNativeTarget "Nomira" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nomira.ssollnncce.com.Nomira;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		51F2617530D8CB3C006A3CFB /* Debug configuration for PBXNativeTarget "NomiraTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nomira.ssollnncce.com.NomiraTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Nomira.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Nomira";
+			};
+			name = Debug;
+		};
+		51F2617630D8CB3C006A3CFB /* Release configuration for PBXNativeTarget "NomiraTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nomira.ssollnncce.com.NomiraTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Nomira.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Nomira";
+			};
+			name = Release;
+		};
+		51F2617830D8CB3C006A3CFB /* Debug configuration for PBXNativeTarget "NomiraUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nomira.ssollnncce.com.NomiraUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Nomira;
+			};
+			name = Debug;
+		};
+		51F2617930D8CB3C006A3CFB /* Release configuration for PBXNativeTarget "NomiraUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nomira.ssollnncce.com.NomiraUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Nomira;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		51F2614D30D8CB3A006A3CFB /* Build configuration list for PBXProject "Nomira" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				51F2616F30D8CB3C006A3CFB /* Debug configuration for PBXProject "Nomira" */,
+				51F2617030D8CB3C006A3CFB /* Release configuration for PBXProject "Nomira" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		51F2617130D8CB3C006A3CFB /* Build configuration list for PBXNativeTarget "Nomira" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				51F2617230D8CB3C006A3CFB /* Debug configuration for PBXNativeTarget "Nomira" */,
+				51F2617330D8CB3C006A3CFB /* Release configuration for PBXNativeTarget "Nomira" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		51F2617430D8CB3C006A3CFB /* Build configuration list for PBXNativeTarget "NomiraTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				51F2617530D8CB3C006A3CFB /* Debug configuration for PBXNativeTarget "NomiraTests" */,
+				51F2617630D8CB3C006A3CFB /* Release configuration for PBXNativeTarget "NomiraTests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		51F2617730D8CB3C006A3CFB /* Build configuration list for PBXNativeTarget "NomiraUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				51F2617830D8CB3C006A3CFB /* Debug configuration for PBXNativeTarget "NomiraUITests" */,
+				51F2617930D8CB3C006A3CFB /* Release configuration for PBXNativeTarget "NomiraUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 51F2614A30D8CB3A006A3CFB /* Project object */;
+	validationLevel = 1;
+}
