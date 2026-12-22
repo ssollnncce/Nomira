@@ -2,13 +2,18 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        VStack{
+            ScrollView{
+                VStack(spacing: 8){
+                    ForEach(Flight.mocks) { flight in
+                        FlightCard(flight: flight)
+                    }
+                }
+                .padding(16)
+            }
         }
-        .padding()
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+        .background(Color(red: 0, green: 0, blue: 0))
     }
 }
 
